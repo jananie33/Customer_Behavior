@@ -1,2 +1,2 @@
 # Customer_Behavior
-Data Analysis project using Exec, SQL, Python and Power BI
+Data Analysis project using Excel, SQL, Python and Power BI
